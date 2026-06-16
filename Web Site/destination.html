@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ceylon Travels - Destinations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="destination.html">Destinations</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html">Book Trip</a>
+</nav>
+
+<div class="container">
+
+    <h2 class="section-title">Beautiful Destinations</h2>
+
+    <div class="filter-section">
+
+        <input
+        type="text"
+        id="searchInput"
+        class="search-bar"
+        placeholder="Search destination...">
+
+        <br>
+
+        <button class="btn-filter active" onclick="filterPlaces('all')">
+            All
+        </button>
+
+        <button class="btn-filter" onclick="filterPlaces('beach')">
+            Beaches
+        </button>
+
+        <button class="btn-filter" onclick="filterPlaces('mountain')">
+            Mountains
+        </button>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="card" data-type="beach" data-name="jaffna">
+
+            <img
+            src=" Photos\1781625811509.jpg"
+            class="place-img">
+
+            <h3>Jaffna</h3>
+
+            <p>
+                Historic temples, Dutch Fort and beautiful islands.
+            </p>
+
+            <button
+            class="btn-details"
+            onclick="showInfo('Jaffna','Visit Nallur Temple, Jaffna Fort and Casuarina Beach.')">
+                More Info
+            </button>
+
+        </div>
+
+        <div class="card" data-type="mountain" data-name="nuwara eliya">
+
+            <img
+            src=" Photos\1781625811493.jpg"
+            class="place-img">
+
+            <h3>Nuwara Eliya</h3>
+
+            <p>
+                Tea estates, waterfalls and cool weather.
+            </p>
+
+            <button
+            class="btn-details"
+            onclick="showInfo('Nuwara Eliya','Visit Gregory Lake, Victoria Park and Worlds End.')">
+                More Info
+            </button>
+
+        </div>
+
+        <div class="card" data-type="beach" data-name="trincomalee">
+
+            <img
+            src="Photos\1781625811475.jpg"
+            class="place-img">
+
+            <h3>Trincomalee</h3>
+
+            <p>
+                Famous beaches and Koneswaram Temple.
+            </p>
+
+            <button
+            class="btn-details"
+            onclick="showInfo('Trincomalee','Visit Nilaveli Beach, Pigeon Island and Koneswaram Temple.')">
+                More Info
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Ceylon Travels. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
